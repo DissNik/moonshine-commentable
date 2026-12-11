@@ -1,12 +1,12 @@
 {
   "resources/css/stylesheet.css": {
     "file": "css/stylesheet.css",
-    "src": "resources/css/stylesheet.css",
-    "isEntry": true,
     "name": "stylesheet",
     "names": [
       "stylesheet.css"
-    ]
+    ],
+    "src": "resources/css/stylesheet.css",
+    "isEntry": true
   },
   "resources/js/script.js": {
     "file": "js/script.js",

@@ -6,9 +6,10 @@ export default defineConfig({
         tailwindcss(),
     ],
     build: {
+        target: ['chrome107', 'edge107', 'firefox104', 'safari16'],
         emptyOutDir: false,
         manifest: 'manifest.json',
-        rollupOptions: {
+        rolldownOptions: {
             input: ['resources/js/script.js', 'resources/css/stylesheet.css'],
             output: {
                 entryFileNames: `js/script.js`,
